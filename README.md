@@ -34,8 +34,3 @@ Auditar un proceso de contratación para garantizar la integridad de los registr
 Con una diferencia de **55.0 puntos porcentuales** en contratación y apenas **2.5 puntos** de diferencia en puntaje técnico promedio, la **alerta ética se activa (`ACTIVADA (True)`)**.
 
 ---
-
-## ▶️ Ejecución y salida esperada
-
-```bash
-python solucion_04.py
